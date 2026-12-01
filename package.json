@@ -1,0 +1,1 @@
+{"description":"The funniest one-line excuse for missing the morning standup — a make.fun bounty entry.","license":"MIT","main":"main.ts","name":"standup-alibi-sprint","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
